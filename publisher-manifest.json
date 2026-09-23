@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f5862752c7108fa53befc775",
+  "owner": "kqqdgcnucp",
+  "repo": "page-169e5bd84cc1fba95ef5ca3e",
+  "title": "鱼舍(YuShe)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "169e5bd84cc1fba95ef5ca3e",
+      "a": "鱼舍(YuShe)",
+      "b": "2027最新官网",
+      "entity": "鱼舍(YuShe)",
+      "brand": "鱼舍(YuShe)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7beaca2f147bead5218e9c1344599a7d67deed25dcd6c625c779438d109541d9",
+      "content": {
+        "primary_entity": "鱼舍(YuShe)",
+        "keyword1": "鱼舍(YuShe)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，鱼舍(YuShe)把套餐分成基础版、旗舰版与团队版，月付分别 ¥15、¥35、¥85，年付则按 ¥150、¥350、¥850 收取。基础版适合手机与平板两三人共用，旗舰版支持 5 台设备并加入 IPLC 专线，团队版提供 1000GB 流量与 20 台设备在线额度，可按需对比。",
+          "AI_HERO_SUBTITLE": "鱼舍多设备订阅方案",
+          "AI_HERO_INTRO": "鱼舍(YuShe)围绕个人与小型团队的多设备上网需求设计订阅套餐，基础版、旗舰版、团队版在流量、设备数量与节点类型上依次递进，可按月或按年支付。挑选时先确认常用设备台数和每月大致流量，再决定订阅周期。",
+          "AI_VISUAL_TITLE": "鱼舍多设备订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按月或按年付",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备在线",
+          "AI_FEATURES_TITLE": "套餐要点",
+          "AI_FEATURES_INTRO": "先看设备数量与每月流量，再对照节点类型与订阅周期做取舍。",
+          "AI_FEATURE_TITLE_1": "按设备选档",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备，旗舰版 5 台，团队版 20 台，按常用终端数量挑选即可。",
+          "AI_FEATURE_TITLE_2": "按流量选档",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，轻度与重度使用分开。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付折算更低，长期使用可先按月试再转年付。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，导入订阅前先确认版本与网络环境。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到客户端配置，按顺序完成即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "按设备数量与每月流量在基础版、旗舰版、团队版中选一档，并决定月付或年付。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用系统的版本与网络条件是否满足客户端运行要求，再准备安装。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端的说明导入订阅信息，完成后在设备上测试连通情况。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "鱼舍订阅上手",
+          "AI_CLOSING_TEXT": "选定套餐并完成客户端配置，即可在常用设备上使用鱼舍订阅。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "鱼舍三档套餐在流量和价格上有什么区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月15元含100GB流量，旗舰版每月35元含300GB流量，团队版每月85元含1000GB流量。按年付费分别为150元、350元和850元，长期使用年付更划算。",
+          "AI_FAQ_QUESTION_2": "一台账号可以同时在多少台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出设备数量时，部分设备可能无法同时连接，建议按实际设备数选择套餐。",
+          "AI_FAQ_QUESTION_3": "订阅信息如何导入到客户端？",
+          "AI_FAQ_ANSWER_3": "根据所用设备系统下载对应客户端，在客户端内找到订阅导入或配置导入入口，粘贴订阅链接后更新节点列表即可。具体步骤可参考客户端使用文档。",
+          "AI_FAQ_QUESTION_4": "不同套餐的节点类型有什么差异？",
+          "AI_FAQ_ANSWER_4": "基础版使用普通线路节点池，旗舰版包含IPLC专线并优化游戏加速，团队版提供VIP专属高带宽节点。对延迟敏感或需要大带宽的场景可选更高档位。",
+          "AI_FAQ_QUESTION_5": "按年付费和按月付费可以随时切换吗？",
+          "AI_FAQ_ANSWER_5": "月付和年付是两种计费周期，通常需要在当前周期结束后再调整。选择年付前建议先评估长期使用需求，避免因设备或流量变化造成不便。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqq05dl21a.com",
+    "host": "xn--9kqq05dl21a.com"
+  },
+  "file_hashes": {
+    "index.html": "d090c3286387f1a9ee93a2f87ec847a79e0b8bb062959bcef14f480ba56cb92b",
+    "sitemap.xml": "4d3e84c871d8b18be7692e9356045234b64e5059c35ba967db279328b021485c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6e8ddf199e0eb5d92d9b3ec263da7e30a452b28db7144cf55630646c983bda62",
+    "robots.txt": "f6dc302db7baee40d7d2105c1dc7b3f2a9e822ce7ca70b556bd7fa6c34ef34fb",
+    "680d06f479c0156851030a52d918166f.txt": "4376fac97e690153f54983f95f7dabfef0025f85ee84b845810bda15c67f60fb"
+  },
+  "revision": "18d17caaab4967235b71c999b26b9954ae202c9c2d24ac37a0414005e0e006c9"
+}
